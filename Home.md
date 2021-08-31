@@ -57,7 +57,11 @@ Creating html File
 Create an issue in GitHub and pull it.
 
 
-Create a branch in GitHub desktop and push it to clod GitHub.
+Create a branch in GitHub desktop. Modified the text file and made a push request.
+
+
+
+forked angular file which you provided in lesson1
 
 
 
