@@ -22,6 +22,8 @@ Project clone to the local repository
 
 Add project files on the local machine. Later commit the file to the local machine and push the file to the cloud
 
+![](![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/0dd1a500753129006e086e0cfd3888e65d57a2d5/web/ICP1/20th.png))
+
 GitHub - Check the file on Cloud
 
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/9th.png)
@@ -51,8 +53,6 @@ Creating a new project
 Creating html File
 
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/19th.png)
-
-![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/0dd1a500753129006e086e0cfd3888e65d57a2d5/web/ICP1/20th.png)
 
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/0dd1a500753129006e086e0cfd3888e65d57a2d5/web/ICP1/21st.png)
 
