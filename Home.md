@@ -20,8 +20,39 @@ Project clone to the local repository
 
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/8th.png)
 
-Adding project files on local machines
+Add project files on the local machine. Later commit the file to the local machine and push the file to the cloud.
 
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c0ceca20c9d6115ba5f49137a0f55d9de87da228/web/ICP1/20th.png)
+
+GitHub - Check the file on Cloud
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/9th.png)
+
+Now create a web storm IDE using UMKC student email id
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/11th.jpeg) 
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/12th.jpeg)
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/13th.jpeg)
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/14th.jpeg)
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/16th.jpeg)
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/16th.jpeg)
+
+Login into WebStrom by using UMKC email.
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/17th.jpeg)
+
+Creating a new project
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/18th.jpeg)
+
+Creating html File
+
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/c393bb0031badfbe0761f7708b60f735bd5f9907/web/ICP1/19th.png)
 
 
 
