@@ -55,19 +55,11 @@ Creating html File
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/0dd1a500753129006e086e0cfd3888e65d57a2d5/web/ICP1/21st.png)
 
 Create an issue in GitHub and pull it.
-
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/7904a1d107597190163d0a554f8f3e3aefbc03af/web/ICP1/23rd.png)
 
 Create a branch in GitHub desktop. Modified the text file and made a push request.
-
-
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/139004ea443683dee085b6dd96b7ff4437abd4b8/web/ICP1/24th.png)
 
 forked angular file which you provided in lesson1
 
-
-
-
-
-
-
-
-
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/7904a1d107597190163d0a554f8f3e3aefbc03af/web/ICP1/25th.png)
