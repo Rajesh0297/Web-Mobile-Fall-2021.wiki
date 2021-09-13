@@ -1,6 +1,8 @@
 # In this ICP we have created a Game web page and a Responsive webpage.
 
-## Task 1:Create ROCK, PAPER, SCISSOR buttons and assign an ID to them.
+## Task 1:Game
+
+## Create ROCK, PAPER, SCISSOR buttons and assign an ID to them.
 
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/ef8154096cd65bd0703f27069a95521ec9983181/web/ICP3/screenshotfor%20wiki/img1.png)
 
