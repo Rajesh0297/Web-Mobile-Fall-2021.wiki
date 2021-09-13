@@ -32,5 +32,4 @@
 ### Output
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/ef8154096cd65bd0703f27069a95521ec9983181/web/ICP3/screenshotfor%20wiki/img9.png)
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/ef8154096cd65bd0703f27069a95521ec9983181/web/ICP3/screenshotfor%20wiki/img%2010.png)
-![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/ef8154096cd65bd0703f27069a95521ec9983181/web/ICP3/screenshotfor%20wiki/img11.png)
-
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/40de14054f0e5b4f3c7a5518b974aeb7695f778a/web/ICP3/screenshotfor%20wiki/imahe%2011.png)
