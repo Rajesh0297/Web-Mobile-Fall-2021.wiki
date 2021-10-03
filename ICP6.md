@@ -17,13 +17,20 @@ https://github.com/Rajesh0297/Web-mobile-Fall-2021/tree/main/web/ICP6/SOURCECODE
 ## Screenshots
 
 ### Home Page View
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/1.png)
 
 ## Recipe Search page where you can enter the recipe and view it's content
-
-
-## Recipes include name, serving, calories, diet type, and list of ingredients
-
-## Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
-
-## If you click on map icon, you will be given direction to that location
-
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/7.png)
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/8.png)
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/9.png)
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/10.png)
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/11.png)
+Search without giving any specific place gives result of recipes only
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/2.png)
+Recipes include name, serving, calories, diet type, and list of ingredients
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/3.png)
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/4.png)
+Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/5.png)
+If you click on map icon, you will be given direction to that location
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/6.png)
