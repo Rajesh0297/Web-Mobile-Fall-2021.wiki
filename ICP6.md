@@ -17,7 +17,7 @@ https://github.com/Rajesh0297/Web-mobile-Fall-2021/tree/main/web/ICP6/SOURCECODE
 ## Screenshots
 
 ### Home Page View
-https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/d00e39c3ba8a2a9417919e2a8c66a72954eb831c/web/ICP6/screenshots/1.png
+![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/d00e39c3ba8a2a9417919e2a8c66a72954eb831c/web/ICP6/screenshots/1.png)
 ## Recipe Search page where you can enter the recipe and view it's content
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/7.png)
 ![](https://github.com/Rajesh0297/Web-mobile-Fall-2021/blob/921e45c046b5fcfbf6ee3cd1fe2123aec00f53a9/web/ICP6/screenshots/8.png)
