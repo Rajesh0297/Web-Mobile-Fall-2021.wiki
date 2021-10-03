@@ -14,3 +14,16 @@ Introduction to routers, services, HTTP, and RESTful APIs in Angular. We will be
 
 # Git Hub Repository
 https://github.com/Rajesh0297/Web-mobile-Fall-2021/tree/main/web/ICP6/SOURCECODE
+## Screenshots
+
+### Home Page View
+
+## Recipe Search page where you can enter the recipe and view it's content
+
+
+## Recipes include name, serving, calories, diet type, and list of ingredients
+
+## Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
+
+## If you click on map icon, you will be given direction to that location
+
