@@ -28,7 +28,10 @@ Logic used for find geographical location of the user. Here I have used ngOnInit
 2. If recipe value is not NULL then it execute the logic to get the list of recipes. In this logic i have used for loop and hits to store the results. 
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/2a6dd03f835e059dc9cd93291e5e0952259b0b1d/web/ICP6/screenshots/12.png)
 ### Search without giving any specific place gives result of recipes only
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/a76a953101ab64ef0c2a3bd01f8bd084a4e7c651/web/ICP6/screenshots/2.png)
 ### Recipes include name, serving, calories, diet type, and list of ingredients
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/a76a953101ab64ef0c2a3bd01f8bd084a4e7c651/web/ICP6/screenshots/3.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/a76a953101ab64ef0c2a3bd01f8bd084a4e7c651/web/ICP6/screenshots/4.png)
 ### Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
 ### If you click on map icon, you will be given direction to that location
 
