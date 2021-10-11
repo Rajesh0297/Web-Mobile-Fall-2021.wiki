@@ -10,26 +10,27 @@ Link to Download Mango DB: https://www.mongodb.com/download-center/community
 We followed all of the steps to connect to the database after installation.
 We need to enter the connection path that we used in our node after launching the MongoDB Compass (app.js).
 After that, we clicked connect and could see the database and collections.
-image1
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/1.png)
 
 **Node Js:**
 It is a server-side programming language that provides a JavaScript runtime environment. It's a scripting language with a lot of capability. 
 Node is used to connect to the database and takes each client's request one at a time, then sends the response to the client based on the path.
 Because JavaScript is asynchronous and runs on a single thread, it sends data in chunks, and the user must wait for the entire data set to load and be presented.
-
-screenshot2
-screenshot3
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/2.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/3.png)
 **Angular**
 Book entries are created by accepting all of the user's input and then using an API call to add the book's details to the database.
-Screenshot 4
-screenshot 5
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/4.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/5.png)
 **EDIT:**
 The book's details are retrieved using the ngOnInit() lifecycle method and displayed to the user. After that, the user can change the existing data and save the book's details to the database. The database is updated with new and updated values.
-Screenshot 6
-screenshot 7
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/6.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/7.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/8.png)
 **DELETING THE BOOK:** 
 Books are removed by matching the parameters to an id that is retrieved from the URL. Only one book is removed because the id value is unique.
-
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/9.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/10.png)
 **OUTPUT**
 
 
