@@ -19,6 +19,7 @@ Because JavaScript is asynchronous and runs on a single thread, it sends data in
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/2.png)
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/3.png)
 **Angular**
+
 Book entries are created by accepting all of the user's input and then using an API call to add the book's details to the database.
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/4.png)
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/5.png)
@@ -32,5 +33,20 @@ Books are removed by matching the parameters to an id that is retrieved from the
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/9.png)
 ![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/10.png)
 **OUTPUT**
-
-
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/11a.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/12.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/13.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/14.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/15a.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/16.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/17.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/18.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/19.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/20.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/21.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/22.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/23.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/24%20(1).png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/25.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/26.png)
+![](https://github.com/Rajesh0297/Web-Mobile-Fall-2021/blob/1368295cc8f8dafef444f067b7b3de2b924c05a5/web/ICP7/Screenshots/27.png)
